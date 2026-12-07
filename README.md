@@ -134,16 +134,6 @@ The users must turn on the location of the device they are using or else the app
 
 
 
-## Contact
-
-Name- Ashma Rai
-<br/>
-
-Student Id- 1098283
-<br/>
-
-Arai2@lakeheadu.ca
-<br/>
 
 
 
